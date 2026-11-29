@@ -49,9 +49,9 @@ export default function LocationServicePage({ params }: Props) {
   return (
     <main className="page-shell">
       <StructuredData data={jsonLd} />
-      <section className="bg-[#050505] px-4 py-20 text-white sm:px-6 lg:px-8">
+      <section className="bg-[#050505] px-4 py-20 text-foreground sm:px-6 lg:px-8">
         <div className="mx-auto max-w-content">
-          <p className="text-xs uppercase tracking-[0.28em] text-cyan-400">{suburb.name}</p>
+          <p className="text-xs uppercase tracking-[0.28em] text-accent">{suburb.name}</p>
           <h1 className="font-display mt-3 text-4xl font-bold">
             {meta.title} facility serving {suburb.name}
           </h1>
@@ -59,7 +59,7 @@ export default function LocationServicePage({ params }: Props) {
         </div>
       </section>
       <section className="px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-content space-y-6 text-ink-muted">
+        <div className="mx-auto max-w-content space-y-6 text-muted">
           <p>
             Xsphere Marketing and Design operates an end-to-end manufacturing floor in Alberton delivering{' '}
             {meta.title.toLowerCase()}. {meta.blurb}
@@ -74,7 +74,7 @@ export default function LocationServicePage({ params }: Props) {
             </Link>
           )}
           <div className="pt-8">
-            <Link href="/contact" className="rounded-md bg-accent px-6 py-3 text-sm font-semibold text-white">
+            <Link href="/contact" className="rounded-md bg-accent px-6 py-3 text-sm font-semibold text-foreground">
               Brief a {suburb.name} project
             </Link>
           </div>

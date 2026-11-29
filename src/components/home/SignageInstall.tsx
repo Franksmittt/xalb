@@ -1,6 +1,25 @@
 import Link from 'next/link';
 import Image from 'next/image';
 
+const cards = [
+  {
+    href: '/services/commercial/dimensional-signage',
+    image: '/images/placeholders/dimensional-signage.svg',
+    label: 'Dimensional',
+    title: 'Letters, logos & lightboxes',
+    body: 'Flat-cut and built-up acrylic/MDF letters, tray signs, and illuminated faces, dry-fit before site.',
+    cta: 'Dimensional signage →',
+  },
+  {
+    href: '/services/commercial/installation',
+    image: '/images/placeholders/installation.svg',
+    label: 'Installation',
+    title: 'Gauteng crews & close-out',
+    body: 'Interiors, fascias, and fleet windows: landlord coordination and punchlist, not a vanishing contractor.',
+    cta: 'Installation services →',
+  },
+];
+
 export default function SignageInstall() {
   return (
     <section className="section-pad border-t border-line bg-surface">
@@ -14,50 +33,31 @@ export default function SignageInstall() {
           </p>
         </div>
 
-        <div className="section-stack grid items-stretch gap-5 lg:grid-cols-2">
-          <Link
-            href="/services/commercial/dimensional-signage"
-            className="group relative flex min-h-[22rem] flex-col justify-end overflow-hidden border border-line lg:min-h-[24rem]"
-          >
-            <Image
-              src="/images/services/installation/Gemini_Generated_Image_ojk0alojk0alojk0.png"
-              alt="Dimensional signage fabrication"
-              fill
-              className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-              sizes="(max-width:1024px) 100vw, 50vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#121612] via-[#121612]/55 to-transparent" />
-            <div className="relative z-10 p-7 text-ink-inverse sm:p-8">
-              <p className="text-xs font-semibold uppercase tracking-wide text-accent-bright">Dimensional</p>
-              <h3 className="mt-2 text-2xl font-bold sm:text-3xl">Letters, logos & lightboxes</h3>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#d5dccb]">
-                Flat-cut and built-up acrylic/MDF letters, tray signs, and illuminated faces, dry-fit before site.
-              </p>
-              <span className="mt-5 inline-block text-sm font-semibold text-accent-bright">Dimensional signage →</span>
-            </div>
-          </Link>
-
-          <Link
-            href="/services/commercial/installation"
-            className="group relative flex min-h-[22rem] flex-col justify-end overflow-hidden border border-line lg:min-h-[24rem]"
-          >
-            <Image
-              src="/images/services/installation/Gemini_Generated_Image_nvcg3fnvcg3fnvcg.png"
-              alt="On-site signage installation"
-              fill
-              className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-              sizes="(max-width:1024px) 100vw, 50vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#121612] via-[#121612]/55 to-transparent" />
-            <div className="relative z-10 p-7 text-ink-inverse sm:p-8">
-              <p className="text-xs font-semibold uppercase tracking-wide text-accent-bright">Installation</p>
-              <h3 className="mt-2 text-2xl font-bold sm:text-3xl">Gauteng crews & close-out</h3>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#d5dccb]">
-                Interiors, fascias, and fleet windows: landlord coordination and punchlist, not a vanishing contractor.
-              </p>
-              <span className="mt-5 inline-block text-sm font-semibold text-accent-bright">Installation services →</span>
-            </div>
-          </Link>
+        <div className="section-stack grid auto-rows-fr items-stretch gap-5 lg:grid-cols-2">
+          {cards.map((card) => (
+            <Link
+              key={card.href}
+              href={card.href}
+              className="group flex h-full flex-col border border-line bg-background"
+            >
+              <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-surface-muted">
+                <Image
+                  src={card.image}
+                  alt=""
+                  fill
+                  className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                  sizes="(max-width:1024px) 100vw, 50vw"
+                  unoptimized
+                />
+              </div>
+              <div className="flex flex-1 flex-col p-6 sm:p-7">
+                <p className="text-xs font-semibold uppercase tracking-wide text-accent">{card.label}</p>
+                <h3 className="mt-2 text-2xl font-bold text-foreground">{card.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{card.body}</p>
+                <span className="mt-5 inline-block text-sm font-semibold text-accent">{card.cta}</span>
+              </div>
+            </Link>
+          ))}
         </div>
       </div>
     </section>

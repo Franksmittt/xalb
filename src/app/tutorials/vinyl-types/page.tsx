@@ -135,13 +135,8 @@ const failureExamples = [
 export default function VinylTypesTutorial() {
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <section className="section-pad py-12 sm:py-20">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-ink-muted">
@@ -154,7 +149,7 @@ export default function VinylTypesTutorial() {
 
           {/* Header */}
           <div className="mb-12">
-            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-[#AEDD33]/20 text-accent mb-4">
+            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-[var(--radius)] bg-accent/20 text-accent mb-4">
               Materials
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
@@ -165,10 +160,10 @@ export default function VinylTypesTutorial() {
               and why choosing the wrong one leads to costly failures.
             </p>
             <div className="flex flex-wrap gap-4 text-sm">
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 ⏱️ 10 min read
               </span>
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 🎯 Beginner
               </span>
             </div>
@@ -198,11 +193,11 @@ export default function VinylTypesTutorial() {
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#2D9CFF]/10 p-6 sm:p-8"
+                className="rounded-3xl border border-accent bg-gradient-to-br from-accent-soft to-[#2D9CFF]/10 p-6 sm:p-8"
               >
                 <div className="flex items-center gap-3 mb-4">
                   <span className="text-4xl">{comparison.cast.icon}</span>
-                  <h3 className="text-2xl font-bold text-white">{comparison.cast.title}</h3>
+                  <h3 className="text-2xl font-bold text-foreground">{comparison.cast.title}</h3>
                 </div>
                 <p className="text-ink-muted mb-6">{comparison.cast.description}</p>
                 
@@ -216,7 +211,7 @@ export default function VinylTypesTutorial() {
                   <ul className="space-y-2">
                     {comparison.cast.characteristics.map((char, i) => (
                       <li key={i} className="flex items-start gap-2 text-ink-muted text-sm">
-                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                         <span>{char}</span>
                       </li>
                     ))}
@@ -239,7 +234,7 @@ export default function VinylTypesTutorial() {
                   <ul className="space-y-1">
                     {comparison.cast.bestFor.map((use, i) => (
                       <li key={i} className="text-ink-muted text-sm flex items-start gap-2">
-                        <span className="mt-1 h-1 w-1 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                        <span className="mt-1 h-1 w-1 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                         <span>{use}</span>
                       </li>
                     ))}
@@ -258,7 +253,7 @@ export default function VinylTypesTutorial() {
               >
                 <div className="flex items-center gap-3 mb-4">
                   <span className="text-4xl">{comparison.calendered.icon}</span>
-                  <h3 className="text-2xl font-bold text-white">{comparison.calendered.title}</h3>
+                  <h3 className="text-2xl font-bold text-foreground">{comparison.calendered.title}</h3>
                 </div>
                 <p className="text-ink-muted mb-6">{comparison.calendered.description}</p>
                 
@@ -272,7 +267,7 @@ export default function VinylTypesTutorial() {
                   <ul className="space-y-2">
                     {comparison.calendered.characteristics.map((char, i) => (
                       <li key={i} className="flex items-start gap-2 text-ink-muted text-sm">
-                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-slate-400 flex-shrink-0" />
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-slate-400 flex-shrink-0" />
                         <span>{char}</span>
                       </li>
                     ))}
@@ -295,7 +290,7 @@ export default function VinylTypesTutorial() {
                   <ul className="space-y-1">
                     {comparison.calendered.bestFor.map((use, i) => (
                       <li key={i} className="text-ink-muted text-sm flex items-start gap-2">
-                        <span className="mt-1 h-1 w-1 rounded-full bg-slate-400 flex-shrink-0" />
+                        <span className="mt-1 h-1 w-1 rounded-[var(--radius)] bg-slate-400 flex-shrink-0" />
                         <span>{use}</span>
                       </li>
                     ))}
@@ -326,7 +321,7 @@ export default function VinylTypesTutorial() {
                 >
                   <h3 className="text-xl font-bold text-ink mb-4">{scenario.scenario}</h3>
                   <div className="grid sm:grid-cols-2 gap-6 mb-4">
-                    <div className={`rounded-xl p-4 ${scenario.winner === 'cast' ? 'border border-[#AEDD33]/30 bg-[#AEDD33]/10' : 'border border-[var(--line)] bg-surface'}`}>
+                    <div className={`rounded-xl p-4 ${scenario.winner === 'cast' ? 'border border-accent bg-accent/10' : 'border border-[var(--line)] bg-surface'}`}>
                       <h4 className="text-sm font-semibold text-accent mb-2">Cast Vinyl</h4>
                       <p className="text-ink font-bold mb-1">{scenario.castCost}</p>
                       <p className="text-ink-muted text-sm">Lifespan: {scenario.castLifespan}</p>
@@ -401,7 +396,7 @@ export default function VinylTypesTutorial() {
           </div>
 
           {/* CTA Section */}
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-8 md:p-12 text-center mb-12">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-8 md:p-12 text-center mb-12">
             <h3 className="text-2xl md:text-3xl font-bold text-ink mb-4">
               Need Help Choosing?
             </h3>
@@ -412,13 +407,13 @@ export default function VinylTypesTutorial() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+                className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
               >
                 Get Expert Advice
               </Link>
               <Link
                 href="/solutions/fleet-branding"
-                className="inline-flex items-center justify-center rounded-full border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
+                className="inline-flex items-center justify-center rounded-[var(--radius)] border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
               >
                 View Our Services
               </Link>

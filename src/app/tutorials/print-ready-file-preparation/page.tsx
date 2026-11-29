@@ -187,13 +187,8 @@ const leadTimeBreakdown = [
 export default function PrintReadyFilePreparation() {
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <section className="section-pad py-12 sm:py-20">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-ink-muted">
@@ -206,7 +201,7 @@ export default function PrintReadyFilePreparation() {
 
           {/* Header */}
           <div className="mb-12">
-            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-[#AEDD33]/20 text-accent mb-4">
+            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-[var(--radius)] bg-accent/20 text-accent mb-4">
               Design & Production
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
@@ -217,17 +212,17 @@ export default function PrintReadyFilePreparation() {
               and set realistic expectations for lead times.
             </p>
             <div className="flex flex-wrap gap-4 text-sm">
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 ⏱️ 12 min read
               </span>
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 🎯 Beginner
               </span>
             </div>
           </div>
 
           {/* Introduction */}
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-6 mb-12">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-6 mb-12">
             <div className="flex gap-4">
               <div className="flex-shrink-0 text-3xl">💡</div>
               <div>
@@ -276,7 +271,7 @@ export default function PrintReadyFilePreparation() {
                       <h4 className="text-lg font-bold text-ink mb-2">Why It Fails</h4>
                       <p className="text-ink-muted">{issue.whyItFails}</p>
                     </div>
-                    <div className="rounded-xl border border-[#AEDD33]/30 bg-[#AEDD33]/10 p-4">
+                    <div className="rounded-xl border border-accent bg-accent/10 p-4">
                       <h4 className="text-lg font-bold text-ink mb-2">The Solution</h4>
                       <p className="text-ink-muted">{issue.solution}</p>
                     </div>
@@ -290,7 +285,7 @@ export default function PrintReadyFilePreparation() {
           <div className="mb-16">
             <h2 className="text-3xl font-bold text-ink mb-6">Resolution Requirements by Print Size</h2>
             <p className="text-ink-muted mb-8 text-lg">
-              The golden rule: <strong className="text-white">300 DPI (dots per inch) at final print size</strong>. 
+              The golden rule: <strong className="text-foreground">300 DPI (dots per inch) at final print size</strong>. 
               This means a 1-meter wide print needs 11,811 pixels wide. Here&apos;s a quick reference:
             </p>
             
@@ -347,7 +342,7 @@ export default function PrintReadyFilePreparation() {
                 >
                   <div className="flex items-center gap-3 mb-4">
                     <span className="text-3xl">{format.icon}</span>
-                    <h3 className="text-xl font-bold text-white">{format.format}</h3>
+                    <h3 className="text-xl font-bold text-foreground">{format.format}</h3>
                   </div>
                   <p className="text-ink-muted mb-4"><strong>Best for:</strong> {format.bestFor}</p>
                   
@@ -357,7 +352,7 @@ export default function PrintReadyFilePreparation() {
                       <ul className="space-y-1 text-sm text-ink-muted">
                         {format.pros.map((pro, i) => (
                           <li key={i} className="flex items-start gap-2">
-                            <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                            <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                             <span>{pro}</span>
                           </li>
                         ))}
@@ -371,7 +366,7 @@ export default function PrintReadyFilePreparation() {
                       <ul className="space-y-1 text-sm text-ink-muted">
                         {format.cons.map((con, i) => (
                           <li key={i} className="flex items-start gap-2">
-                            <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                            <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                             <span>{con}</span>
                           </li>
                         ))}
@@ -409,8 +404,8 @@ export default function PrintReadyFilePreparation() {
                     </div>
                     <div className="flex-1">
                       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
-                        <h3 className="text-2xl font-bold text-white">{stage.stage}</h3>
-                        <span className="px-4 py-2 rounded-full bg-[#FF6B00]/10 text-[#FF6B00] border border-[#FF6B00]/30 text-sm font-semibold">
+                        <h3 className="text-2xl font-bold text-foreground">{stage.stage}</h3>
+                        <span className="px-4 py-2 rounded-[var(--radius)] bg-[#FF6B00]/10 text-[#FF6B00] border border-[#FF6B00]/30 text-sm font-semibold">
                           {stage.duration}
                         </span>
                       </div>
@@ -421,7 +416,7 @@ export default function PrintReadyFilePreparation() {
                   <ul className="space-y-2 ml-18">
                     {stage.whatHappens.map((item, i) => (
                       <li key={i} className="flex items-start gap-3 text-ink-muted">
-                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -430,7 +425,7 @@ export default function PrintReadyFilePreparation() {
               ))}
             </div>
 
-            <div className="mt-8 rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-6">
+            <div className="mt-8 rounded-3xl border border-accent bg-accent-soft p-6">
               <h4 className="text-xl font-bold text-ink mb-3">📊 Typical Timeline Example</h4>
               <div className="space-y-2 text-ink-muted">
                 <p><strong>Rush Job (if possible):</strong> 3-5 days total</p>
@@ -444,7 +439,7 @@ export default function PrintReadyFilePreparation() {
           </div>
 
           {/* Quick Checklist */}
-          <div className="mb-16 rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-8">
+          <div className="mb-16 rounded-3xl border border-accent bg-accent-soft p-8">
             <h2 className="text-3xl font-bold text-ink mb-6">✅ Print-Ready Checklist</h2>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
@@ -458,7 +453,7 @@ export default function PrintReadyFilePreparation() {
                 'No low-res images stretched',
               ].map((item, index) => (
                 <div key={index} className="flex items-center gap-3 text-ink-muted">
-                  <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#AEDD33]/20 border border-[#AEDD33] flex items-center justify-center text-sm">
+                  <span className="flex-shrink-0 w-6 h-6 rounded-[var(--radius)] bg-accent/20 border border-accent flex items-center justify-center text-sm">
                     ✓
                   </span>
                   <span>{item}</span>
@@ -468,7 +463,7 @@ export default function PrintReadyFilePreparation() {
           </div>
 
           {/* CTA Section */}
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-8 md:p-12 text-center mb-12">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-8 md:p-12 text-center mb-12">
             <h3 className="text-2xl md:text-3xl font-bold text-ink mb-4">
               Still Not Sure? We&apos;re Here to Help
             </h3>
@@ -479,13 +474,13 @@ export default function PrintReadyFilePreparation() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+                className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
               >
                 Get Free File Review
               </Link>
               <Link
                 href="/resources/print-ready-checklist"
-                className="inline-flex items-center justify-center rounded-full border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
+                className="inline-flex items-center justify-center rounded-[var(--radius)] border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
               >
                 Download Checklist
               </Link>

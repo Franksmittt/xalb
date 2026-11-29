@@ -72,13 +72,8 @@ export default function UVProtectionPage() {
 
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-20">
+      <section className="section-pad">
         <div className="max-w-5xl mx-auto">
           <div className="mb-12">
             <Link href="/resources" className="inline-flex items-center text-sm text-accent hover:text-accent mb-6 transition-colors">
@@ -86,7 +81,7 @@ export default function UVProtectionPage() {
             </Link>
             <p className="text-xs uppercase tracking-[0.4em] text-accent mb-4">Production Guide</p>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-              <span className="block text-white">UV Protection Ratings</span>
+              <span className="block text-foreground">UV Protection Ratings</span>
               <span className="block text-accent">
                 Material Durability & Fade Resistance
               </span>
@@ -108,8 +103,8 @@ export default function UVProtectionPage() {
                     <p className="text-ink-muted mb-4">{material.description}</p>
                   </div>
                   <div className="flex flex-col gap-2">
-                    <span className={`inline-block px-3 py-1 text-sm font-semibold rounded-full ${
-                      material.rating === 'Excellent' ? 'bg-[#AEDD33]/10 text-accent' :
+                    <span className={`inline-block px-3 py-1 text-sm font-semibold rounded-[var(--radius)] ${
+                      material.rating === 'Excellent' ? 'bg-accent/10 text-accent' :
                       material.rating === 'Good' ? 'bg-[#FF6B00]/10 text-[#FF6B00]' :
                       'bg-[#FF1744]/10 text-[#FF1744]'
                     }`}>
@@ -121,7 +116,7 @@ export default function UVProtectionPage() {
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
                     <h3 className="text-sm font-semibold text-ink-muted mb-3 uppercase tracking-wide">Lifespan</h3>
-                    <p className="text-2xl font-bold text-white">{material.lifespan}</p>
+                    <p className="text-2xl font-bold text-foreground">{material.lifespan}</p>
                     <p className="text-sm text-ink-muted mt-1">Typical outdoor lifespan in SA conditions</p>
                   </div>
                   <div>
@@ -129,7 +124,7 @@ export default function UVProtectionPage() {
                     <ul className="space-y-2">
                       {material.bestFor.map((use) => (
                         <li key={use} className="flex items-start gap-2 text-ink-muted">
-                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33]" />
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent" />
                           <span>{use}</span>
                         </li>
                       ))}
@@ -145,21 +140,21 @@ export default function UVProtectionPage() {
             <ul className="grid md:grid-cols-2 gap-3">
               {factors.map((factor, index) => (
                 <li key={index} className="flex items-start gap-3">
-                  <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                  <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                   <span className="text-ink-muted">{factor}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/5 to-[#1E8F40]/5 p-8 text-center">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-8 text-center">
             <h3 className="text-2xl font-bold text-ink mb-3">Need Material Recommendations?</h3>
             <p className="text-ink-muted mb-6">
               Our production team can help you select materials with the right UV protection for your specific application and location.
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+              className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
             >
               Consult Our Team
             </Link>

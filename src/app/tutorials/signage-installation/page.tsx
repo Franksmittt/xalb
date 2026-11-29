@@ -157,13 +157,8 @@ const surfaceTypes = [
 export default function SignageInstallationTutorial() {
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <section className="section-pad py-12 sm:py-20">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-ink-muted">
@@ -176,7 +171,7 @@ export default function SignageInstallationTutorial() {
 
           {/* Header */}
           <div className="mb-12">
-            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-[#AEDD33]/20 text-accent mb-4">
+            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-[var(--radius)] bg-accent/20 text-accent mb-4">
               Installation
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
@@ -187,10 +182,10 @@ export default function SignageInstallationTutorial() {
               adhesive application, and weatherproofing. Learn why proper installation matters.
             </p>
             <div className="flex flex-wrap gap-4 text-sm">
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 ⏱️ 12 min read
               </span>
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 🎯 Advanced
               </span>
             </div>
@@ -246,7 +241,7 @@ export default function SignageInstallationTutorial() {
                   <ul className="space-y-3 mb-4">
                     {step.details.map((detail, detailIndex) => (
                       <li key={detailIndex} className="flex items-start gap-3 text-ink-muted">
-                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                         <span>{detail}</span>
                       </li>
                     ))}
@@ -259,7 +254,7 @@ export default function SignageInstallationTutorial() {
                   )}
 
                   {step.tip && (
-                    <div className="rounded-xl border border-[#AEDD33]/30 bg-[#AEDD33]/10 p-4 mt-4">
+                    <div className="rounded-xl border border-accent bg-accent/10 p-4 mt-4">
                       <p className="text-ink-muted"><strong>💡 Pro Tip:</strong> {step.tip}</p>
                     </div>
                   )}
@@ -337,26 +332,26 @@ export default function SignageInstallationTutorial() {
             <h2 className="text-2xl font-bold text-ink mb-4">⚠️ Safety Considerations</h2>
             <ul className="space-y-3 text-ink-muted">
               <li className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                 <span><strong>Working at Height:</strong> Requires proper safety equipment, certification, and insurance. Never attempt elevated installations without proper training.</span>
               </li>
               <li className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                 <span><strong>Electrical Safety:</strong> Illuminated signage requires licensed electricians. Never attempt electrical work yourself.</span>
               </li>
               <li className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                 <span><strong>Permits & Regulations:</strong> Many installations require permits. Check local bylaws before starting.</span>
               </li>
               <li className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                 <span><strong>Equipment:</strong> Professional tools and equipment are essential for safe, quality installations.</span>
               </li>
             </ul>
           </div>
 
           {/* Professional Services CTA */}
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-8 md:p-12 text-center mb-12">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-8 md:p-12 text-center mb-12">
             <h3 className="text-2xl md:text-3xl font-bold text-ink mb-4">
               Why Professional Installation is Worth It
             </h3>
@@ -366,32 +361,32 @@ export default function SignageInstallationTutorial() {
             </p>
             <ul className="grid sm:grid-cols-2 gap-4 mb-8 text-left max-w-3xl mx-auto">
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Certified installers with proper training</span>
               </li>
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Professional equipment and tools</span>
               </li>
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Insurance and liability coverage</span>
               </li>
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Installation warranty and support</span>
               </li>
             </ul>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+                className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
               >
                 Get Professional Installation Quote
               </Link>
               <Link
                 href="/solutions/installation"
-                className="inline-flex items-center justify-center rounded-full border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
+                className="inline-flex items-center justify-center rounded-[var(--radius)] border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
               >
                 View Installation Services
               </Link>

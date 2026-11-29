@@ -167,13 +167,8 @@ const commonMistakes = [
 export default function VinylApplicationTutorial() {
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <section className="section-pad py-12 sm:py-20">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-ink-muted">
@@ -186,7 +181,7 @@ export default function VinylApplicationTutorial() {
 
           {/* Header */}
           <div className="mb-12">
-            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-[#AEDD33]/20 text-accent mb-4">
+            <span className="inline-block px-3 py-1 text-xs font-semibold rounded-[var(--radius)] bg-accent/20 text-accent mb-4">
               Vehicle Wrapping
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
@@ -197,10 +192,10 @@ export default function VinylApplicationTutorial() {
               proper application techniques, and avoid costly mistakes that lead to premature failure.
             </p>
             <div className="flex flex-wrap gap-4 text-sm">
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 ⏱️ 15 min read
               </span>
-              <span className="px-4 py-2 rounded-full bg-surface text-ink-muted border border-[var(--line)]">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-surface text-ink-muted border border-[var(--line)]">
                 🎯 Intermediate
               </span>
             </div>
@@ -243,12 +238,12 @@ export default function VinylApplicationTutorial() {
                     </div>
                   )}
                   {item.type === 'comparison' && 'title' in item && 'points' in item && item.points && (
-                    <div className={`rounded-2xl border p-6 mb-4 ${item.highlight ? 'border-[#AEDD33]/30 bg-[#AEDD33]/10' : 'border-[var(--line)] bg-surface'}`}>
+                    <div className={`rounded-2xl border p-6 mb-4 ${item.highlight ? 'border-accent bg-accent/10' : 'border-[var(--line)] bg-surface'}`}>
                       <h3 className="text-xl font-bold text-ink mb-4">{item.title}</h3>
                       <ul className="space-y-2">
                         {item.points.map((point, pointIndex) => (
                           <li key={pointIndex} className="flex items-start gap-3 text-ink-muted">
-                            <span className={`mt-1.5 h-1.5 w-1.5 rounded-full flex-shrink-0 ${item.highlight ? 'bg-[#AEDD33]' : 'bg-slate-400'}`} />
+                            <span className={`mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] flex-shrink-0 ${item.highlight ? 'bg-accent' : 'bg-slate-400'}`} />
                             <span>{point}</span>
                           </li>
                         ))}
@@ -259,7 +254,7 @@ export default function VinylApplicationTutorial() {
                     <ul className="space-y-2 ml-6">
                       {item.items.map((listItem, listIndex) => (
                         <li key={listIndex} className="text-ink-muted flex items-start gap-3">
-                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF6B00] flex-shrink-0" />
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF6B00] flex-shrink-0" />
                           <span>{listItem}</span>
                         </li>
                       ))}
@@ -305,7 +300,7 @@ export default function VinylApplicationTutorial() {
                   <ul className="space-y-3 mb-4">
                     {step.details.map((detail, detailIndex) => (
                       <li key={detailIndex} className="flex items-start gap-3 text-ink-muted">
-                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                         <span>{detail}</span>
                       </li>
                     ))}
@@ -318,7 +313,7 @@ export default function VinylApplicationTutorial() {
                   )}
 
                   {step.tip && (
-                    <div className="rounded-xl border border-[#AEDD33]/30 bg-[#AEDD33]/10 p-4 mt-4">
+                    <div className="rounded-xl border border-accent bg-accent/10 p-4 mt-4">
                       <p className="text-ink-muted"><strong>💡 Pro Tip:</strong> {step.tip}</p>
                     </div>
                   )}
@@ -354,7 +349,7 @@ export default function VinylApplicationTutorial() {
           </div>
 
           {/* Professional Services CTA */}
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/10 to-[#1E8F40]/10 p-8 md:p-12 text-center mb-12">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-8 md:p-12 text-center mb-12">
             <h3 className="text-2xl md:text-3xl font-bold text-ink mb-4">
               Why Professional Installation Matters
             </h3>
@@ -363,32 +358,32 @@ export default function VinylApplicationTutorial() {
             </p>
             <ul className="grid sm:grid-cols-2 gap-4 mb-8 text-left max-w-3xl mx-auto">
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Premium cast vinyl with 5-7 year warranty</span>
               </li>
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Certified installers with years of experience</span>
               </li>
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Climate-controlled installation facility</span>
               </li>
               <li className="flex items-start gap-3 text-ink-muted">
-                <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                <span className="mt-1 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                 <span>Post-installation warranty and support</span>
               </li>
             </ul>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+                className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
               >
                 Get a Professional Quote
               </Link>
               <Link
                 href="/solutions/fleet-branding"
-                className="inline-flex items-center justify-center rounded-full border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
+                className="inline-flex items-center justify-center rounded-[var(--radius)] border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
               >
                 View Fleet Branding Services
               </Link>
