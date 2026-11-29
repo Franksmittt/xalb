@@ -268,7 +268,7 @@ export const commercialServices: CatalogService[] = [
     tagline: 'Pull-ups, gazebos, banner walls, shark fins, and event display systems, printed and finished for site.',
     summary:
       'High-impact portable and event display for retail activations, exhibitions, and roadshows. Hardware and media specified together so the brand is hard to miss, and the kit survives the tour.',
-    heroImage: '/images/services/large_format/Gemini_Generated_Image_y6btqdy6btqdy6bt.png',
+    heroImage: '/images/placeholders/display-branding.svg',
     leadTime: '3–7 days typical',
     capacity: 'Event kits + national rollout support',
     qa: 'Hardware check + graphic proof',
@@ -360,7 +360,7 @@ export const commercialServices: CatalogService[] = [
     tagline: 'Direct print to Correx, foam, acrylic, ACM, Chromadek, and display boards, cut and finished for site.',
     summary:
       'Flatbed and hybrid UV onto rigid sheets used every day in South African signage: Correx, Chromadek, DiBond/ACM, Perspex, foam board, and Xanita. Contour cut and CNC-trimmed so the print and the edge are one job.',
-    heroImage: '/images/services/large_format/Gemini_Generated_Image_m4v1gsm4v1gsm4v1.png',
+    heroImage: '/images/placeholders/rigid-substrates.svg',
     leadTime: '3–6 days',
     capacity: 'Sheet sizes to CNC / flatbed bed',
     qa: 'White ink / adhesion checks',
@@ -468,7 +468,7 @@ export const commercialServices: CatalogService[] = [
     tagline: 'Gauteng install crews for signage, interiors, facades, and fleet, with method statements and photo close-out.',
     summary:
       'Making the piece is half the job. Certified crews install interior identity, shop-fronts, and selected elevated work across Gauteng, with landlord coordination and a punchlist.',
-    heroImage: '/images/services/installation/Gemini_Generated_Image_nvcg3fnvcg3fnvcg.png',
+    heroImage: '/images/placeholders/installation.svg',
     leadTime: 'Same-week slots when scheduled',
     capacity: 'Gauteng + partner network',
     qa: 'Photo + checklist handover',
@@ -506,7 +506,7 @@ export const commercialServices: CatalogService[] = [
       'Design that already knows the bed size, the fold, and the wrap template. Identity, campaigns, and production files so the factory is not reverse-engineering a JPEG.',
     heroImage: '/images/design-studio.png',
     leadTime: '48–96 hours for concepts',
-    capacity: 'Production-ready AI / CAD',
+    capacity: 'Production-ready Illustrator / CAD',
     qa: 'Internal fab review before client proof',
     materials: [],
     highlights: [
@@ -624,7 +624,7 @@ export function servicePath(service: CatalogService | string) {
   return `/services/${entry.silo}/${entry.slug}`;
 }
 
-/** Card art for catalogue grids. Swap these SVG placeholders for final photography. */
+/** Card art for catalogue grids. */
 export function serviceCardImage(service: CatalogService | string) {
   const slug = typeof service === 'string' ? service : service.slug;
   return `/images/placeholders/${slug}.svg`;

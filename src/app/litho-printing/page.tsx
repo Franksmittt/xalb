@@ -108,19 +108,14 @@ export default function LithoPrintingPage() {
 
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-20">
+      <section className="section-pad">
         <div className="max-w-7xl mx-auto">
           {/* Hero Section */}
           <div className="text-center mb-16">
             <p className="text-xs uppercase tracking-[0.4em] text-accent mb-4">Print Services</p>
             <h1 className="text-4xl md:text-6xl font-extrabold mb-6">
-              <span className="block text-white">Lithographic Printing</span>
+              <span className="block text-foreground">Lithographic Printing</span>
               <span className="block text-accent">
                 Offset Excellence for High-Volume Projects
               </span>
@@ -129,13 +124,13 @@ export default function LithoPrintingPage() {
               Professional lithographic (offset) printing for superior quality, cost-effective large runs, and consistent color reproduction.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
-              <span className="px-4 py-2 rounded-full bg-[#AEDD33]/10 text-accent border border-[#AEDD33]/30">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-accent/10 text-accent border border-accent">
                 Lead Time: 10 Days
               </span>
-              <span className="px-4 py-2 rounded-full bg-[#FF6B00]/10 text-[#FF6B00] border border-[#FF6B00]/30">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-[#FF6B00]/10 text-[#FF6B00] border border-[#FF6B00]/30">
                 Minimum: 1000 Units
               </span>
-              <span className="px-4 py-2 rounded-full bg-[#FF1744]/10 text-[#FF1744] border border-[#FF1744]/30">
+              <span className="px-4 py-2 rounded-[var(--radius)] bg-[#FF1744]/10 text-[#FF1744] border border-[#FF1744]/30">
                 Up to B1 Format
               </span>
             </div>
@@ -167,23 +162,23 @@ export default function LithoPrintingPage() {
                 <h3 className="text-xl font-bold text-ink mb-4">The Offset Process</h3>
                 <ol className="space-y-4 text-ink-muted">
                   <li className="flex gap-3">
-                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#AEDD33]/20 border border-[#AEDD33] text-accent flex items-center justify-center text-sm font-bold">1</span>
+                    <span className="flex-shrink-0 w-6 h-6 rounded-[var(--radius)] bg-accent/20 border border-accent text-accent flex items-center justify-center text-sm font-bold">1</span>
                     <span>Printing plates are created from your digital files: one plate per color (CMYK or spot colors).</span>
                   </li>
                   <li className="flex gap-3">
-                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#AEDD33]/20 border border-[#AEDD33] text-accent flex items-center justify-center text-sm font-bold">2</span>
+                    <span className="flex-shrink-0 w-6 h-6 rounded-[var(--radius)] bg-accent/20 border border-accent text-accent flex items-center justify-center text-sm font-bold">2</span>
                     <span>Each plate is mounted on the press cylinder and dampened with water, then inked.</span>
                   </li>
                   <li className="flex gap-3">
-                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#AEDD33]/20 border border-[#AEDD33] text-accent flex items-center justify-center text-sm font-bold">3</span>
+                    <span className="flex-shrink-0 w-6 h-6 rounded-[var(--radius)] bg-accent/20 border border-accent text-accent flex items-center justify-center text-sm font-bold">3</span>
                     <span>The inked image transfers (offsets) from the plate to a rubber blanket cylinder.</span>
                   </li>
                   <li className="flex gap-3">
-                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#AEDD33]/20 border border-[#AEDD33] text-accent flex items-center justify-center text-sm font-bold">4</span>
+                    <span className="flex-shrink-0 w-6 h-6 rounded-[var(--radius)] bg-accent/20 border border-accent text-accent flex items-center justify-center text-sm font-bold">4</span>
                     <span>The blanket then transfers the image onto the paper as it passes through the press.</span>
                   </li>
                   <li className="flex gap-3">
-                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-[#AEDD33]/20 border border-[#AEDD33] text-accent flex items-center justify-center text-sm font-bold">5</span>
+                    <span className="flex-shrink-0 w-6 h-6 rounded-[var(--radius)] bg-accent/20 border border-accent text-accent flex items-center justify-center text-sm font-bold">5</span>
                     <span>Multiple colors are printed in sequence, with precise registration between color passes.</span>
                   </li>
                 </ol>
@@ -192,24 +187,24 @@ export default function LithoPrintingPage() {
                 <h3 className="text-xl font-bold text-ink mb-4">Why Choose Litho?</h3>
                 <ul className="space-y-4 text-ink-muted">
                   <li className="flex items-start gap-3">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
-                    <span><strong className="text-white">Superior Quality:</strong> Unmatched sharpness and color accuracy for professional results.</span>
+                    <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
+                    <span><strong className="text-foreground">Superior Quality:</strong> Unmatched sharpness and color accuracy for professional results.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
-                    <span><strong className="text-white">Cost at Scale:</strong> Per-unit cost decreases significantly with higher quantities.</span>
+                    <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
+                    <span><strong className="text-foreground">Cost at Scale:</strong> Per-unit cost decreases significantly with higher quantities.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
-                    <span><strong className="text-white">Color Matching:</strong> PMS spot colors and brand colors reproduced with precision.</span>
+                    <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
+                    <span><strong className="text-foreground">Color Matching:</strong> PMS spot colors and brand colors reproduced with precision.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
-                    <span><strong className="text-white">Material Options:</strong> Wide range of paper stocks, weights, and finishes available.</span>
+                    <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
+                    <span><strong className="text-foreground">Material Options:</strong> Wide range of paper stocks, weights, and finishes available.</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
-                    <span><strong className="text-white">Consistency:</strong> Every print in the run matches perfectly, with no variations.</span>
+                    <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
+                    <span><strong className="text-foreground">Consistency:</strong> Every print in the run matches perfectly, with no variations.</span>
                   </li>
                 </ul>
               </div>
@@ -246,7 +241,7 @@ export default function LithoPrintingPage() {
                   <ul className="space-y-2">
                     {category.items.map((item) => (
                       <li key={item} className="flex items-start gap-2 text-ink-muted text-sm">
-                        <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                        <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -275,7 +270,7 @@ export default function LithoPrintingPage() {
                         <p className="text-ink-muted">{step.description}</p>
                       </div>
                     </div>
-                    <span className="flex-shrink-0 px-4 py-2 rounded-full bg-[#FF6B00]/10 text-[#FF6B00] border border-[#FF6B00]/30 text-sm font-semibold">
+                    <span className="flex-shrink-0 px-4 py-2 rounded-[var(--radius)] bg-[#FF6B00]/10 text-[#FF6B00] border border-[#FF6B00]/30 text-sm font-semibold">
                       {step.duration}
                     </span>
                   </div>
@@ -293,20 +288,20 @@ export default function LithoPrintingPage() {
                   <h3 className="text-xl font-bold text-ink mb-4">Capabilities</h3>
                   <ul className="space-y-3 text-ink-muted">
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
-                      <span><strong className="text-white">Sheet Size:</strong> Up to B1 format (707mm × 1000mm)</span>
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
+                      <span><strong className="text-foreground">Sheet Size:</strong> Up to B1 format (707mm × 1000mm)</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
-                      <span><strong className="text-white">Paper Weight:</strong> 80gsm to 400gsm</span>
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
+                      <span><strong className="text-foreground">Paper Weight:</strong> 80gsm to 400gsm</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
-                      <span><strong className="text-white">Color:</strong> CMYK + up to 2 PMS spot colors</span>
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
+                      <span><strong className="text-foreground">Color:</strong> CMYK + up to 2 PMS spot colors</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
-                      <span><strong className="text-white">Resolution:</strong> Up to 300 line screen (lpi)</span>
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
+                      <span><strong className="text-foreground">Resolution:</strong> Up to 300 line screen (lpi)</span>
                     </li>
                   </ul>
                 </div>
@@ -314,23 +309,23 @@ export default function LithoPrintingPage() {
                   <h3 className="text-xl font-bold text-ink mb-4">Finishing Options</h3>
                   <ul className="space-y-3 text-ink-muted">
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                       <span>Cutting and trimming</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                       <span>Folding (various fold types)</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                       <span>Binding (stapling, perfect binding, spiral)</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                       <span>Laminating and varnishing</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#FF1744] flex-shrink-0" />
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-[#FF1744] flex-shrink-0" />
                       <span>Embossing and foil stamping</span>
                     </li>
                   </ul>
@@ -340,7 +335,7 @@ export default function LithoPrintingPage() {
           </div>
 
           {/* CTA Section */}
-          <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/5 to-[#1E8F40]/5 p-8 md:p-12 text-center">
+          <div className="rounded-3xl border border-accent bg-accent-soft p-8 md:p-12 text-center">
             <h3 className="text-3xl font-bold text-ink mb-4">Ready to Start Your Litho Project?</h3>
             <p className="text-lg text-ink-muted mb-8 max-w-2xl mx-auto">
               Get a quote for your high-volume printing project. Our team will review your specifications and provide pricing within 24 hours.
@@ -348,13 +343,13 @@ export default function LithoPrintingPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+                className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
               >
                 Request a Quote
               </Link>
               <Link
                 href="/resources/print-ready-checklist"
-                className="inline-flex items-center justify-center rounded-full border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
+                className="inline-flex items-center justify-center rounded-[var(--radius)] border border-[var(--line)] px-8 py-4 text-base font-semibold text-ink hover:border-white/60 transition-all"
               >
                 Print-Ready Checklist
               </Link>

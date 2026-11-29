@@ -98,10 +98,10 @@ export default function ServicePage({ params }: Props) {
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-bright">
               {isCore ? "Core focus" : "Workshop service"}
             </p>
-            <h1 className="font-display mt-4 text-4xl font-bold text-white md:text-5xl">
+            <h1 className="font-display mt-4 text-4xl font-bold text-foreground md:text-5xl">
               {service.title}
             </h1>
-            <p className="mt-4 text-lg text-white/85">{service.tagline}</p>
+            <p className="mt-4 text-lg text-muted">{service.tagline}</p>
             <p className="mt-4 max-w-2xl text-white/75">{service.summary}</p>
             <div className="mt-6 flex flex-wrap gap-4 text-sm text-white/65">
               <span>{service.leadTime}</span>
@@ -119,7 +119,7 @@ export default function ServicePage({ params }: Props) {
               </Link>
               <Link
                 href="/solutions"
-                className="inline-flex items-center justify-center rounded-md border border-white/40 px-6 py-3 text-sm font-semibold text-white"
+                className="inline-flex items-center justify-center rounded-md border border-white/40 px-6 py-3 text-sm font-semibold text-foreground"
               >
                 All solutions
               </Link>
@@ -132,10 +132,10 @@ export default function ServicePage({ params }: Props) {
         <div className="mx-auto grid max-w-content gap-6 sm:grid-cols-3">
           {service.highlights.map((highlight) => (
             <div key={highlight.label} className="border-l-2 border-accent pl-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-muted">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
                 {highlight.label}
               </p>
-              <p className="font-display mt-2 text-2xl font-bold text-ink">{highlight.value}</p>
+              <p className="font-display mt-2 text-2xl font-bold text-foreground">{highlight.value}</p>
             </div>
           ))}
         </div>
@@ -145,10 +145,10 @@ export default function ServicePage({ params }: Props) {
         <div className="mx-auto grid max-w-content gap-12 lg:grid-cols-2">
           <div>
             <p className="section-eyebrow">What we deliver</p>
-            <ul className="mt-5 space-y-3 text-ink-muted">
+            <ul className="mt-5 space-y-3 text-muted">
               {service.bullets.map((bullet) => (
                 <li key={bullet} className="flex items-start gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-[var(--radius)] bg-accent" />
                   <span>{bullet}</span>
                 </li>
               ))}
@@ -156,10 +156,10 @@ export default function ServicePage({ params }: Props) {
           </div>
           <div>
             <p className="section-eyebrow">Deliverables</p>
-            <ul className="mt-5 space-y-3 text-ink-muted">
+            <ul className="mt-5 space-y-3 text-muted">
               {service.deliverables.map((deliverable) => (
                 <li key={deliverable} className="flex items-start gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-[var(--radius)] bg-accent" />
                   <span>{deliverable}</span>
                 </li>
               ))}
@@ -172,10 +172,10 @@ export default function ServicePage({ params }: Props) {
         <div className="mx-auto grid max-w-content gap-12 md:grid-cols-2">
           <div>
             <p className="section-eyebrow">Specialties</p>
-            <ul className="mt-5 space-y-3 text-ink-muted">
+            <ul className="mt-5 space-y-3 text-muted">
               {service.specialties.map((line) => (
                 <li key={line} className="flex items-start gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-[var(--radius)] bg-accent" />
                   <span>{line}</span>
                 </li>
               ))}
@@ -183,10 +183,10 @@ export default function ServicePage({ params }: Props) {
           </div>
           <div>
             <p className="section-eyebrow">How we help</p>
-            <ul className="mt-5 space-y-3 text-ink-muted">
+            <ul className="mt-5 space-y-3 text-muted">
               {service.valueAdds.map((line) => (
                 <li key={line} className="flex items-start gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-[var(--radius)] bg-accent" />
                   <span>{line}</span>
                 </li>
               ))}
@@ -198,7 +198,7 @@ export default function ServicePage({ params }: Props) {
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-content">
           <p className="section-eyebrow">Gallery</p>
-          <h2 className="font-display mt-3 text-2xl font-bold text-ink">From the workshop</h2>
+          <h2 className="font-display mt-3 text-2xl font-bold text-foreground">From the workshop</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
             {service.gallery.map((image, index) => (
               <div
@@ -222,7 +222,7 @@ export default function ServicePage({ params }: Props) {
         <div className="mx-auto flex max-w-content flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="section-eyebrow">Next step</p>
-            <h2 className="font-display mt-2 text-2xl font-bold text-ink md:text-3xl">
+            <h2 className="font-display mt-2 text-2xl font-bold text-foreground md:text-3xl">
               {service.leadTime} typical · talk through your brief
             </h2>
           </div>

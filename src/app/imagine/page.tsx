@@ -89,7 +89,7 @@ const ideas = [
     title: 'Wedding & celebration pieces',
     wow: 'Guest books, cake toppers, table maps: made, not ordered from a template farm.',
     copy: 'Custom cut shapes and engraved details for days people actually remember.',
-    image: '/images/services/large_format/Gemini_Generated_Image_y6btqdy6btqdy6bt.png',
+    image: '/images/placeholders/display-branding.svg',
     span: '',
   },
   {
@@ -100,7 +100,7 @@ const ideas = [
     title: 'Campaign gifts that feel expensive',
     wow: '200 units. Same detail. Zero “cheap promo” energy.',
     copy: 'Launch gifts, client thank-yous, and novelty drops produced as a real batch.',
-    image: '/images/services/large_format/Gemini_Generated_Image_m4v1gsm4v1gsm4v1.png',
+    image: '/images/placeholders/rigid-substrates.svg',
     span: '',
   },
   {
@@ -122,7 +122,7 @@ const ideas = [
     title: 'Wayfinding kits',
     wow: 'A whole building that finally makes sense.',
     copy: 'Room IDs, arrows, directories, and plaques cut as a matching system.',
-    image: '/images/services/installation/Gemini_Generated_Image_3vealc3vealc3vea.png',
+    image: '/images/placeholders/dimensional-signage.svg',
     span: '',
   },
   {
@@ -133,7 +133,7 @@ const ideas = [
     title: 'Prototype the thing in your head',
     wow: 'Sketch → cut file → physical part.',
     copy: 'For the young maker with an idea: housings, jigs, product shells, display mocks, first editions.',
-    image: '/images/services/large_format/Gemini_Generated_Image_w5o6l4w5o6l4w5o6.png',
+    image: '/images/placeholders/cnc-laser-cutting.svg',
     span: '',
   },
   {
@@ -144,7 +144,7 @@ const ideas = [
     title: 'Wall art & pattern panels',
     wow: 'Mandala, map, skyline, custom illustration, cut into material.',
     copy: 'Arts-and-crafts energy with workshop precision. Personal pieces or retail-ready runs.',
-    image: '/images/services/large_format/Gemini_Generated_Image_rhxz54rhxz54rhxz.png',
+    image: '/images/placeholders/mdf-wood-routing.svg',
     span: '',
   },
   {
@@ -177,7 +177,7 @@ const ideas = [
     title: 'Personalised gifts & keepsakes',
     wow: 'Names, dates, maps, inside jokes, burned into something real.',
     copy: 'Coasters, key tags, frames, ornaments, memory pieces. Small, special, addictive.',
-    image: '/images/services/installation/Gemini_Generated_Image_ojk0alojk0alojk0.png',
+    image: '/images/placeholders/dimensional-signage.svg',
     span: 'lg:col-span-2',
   },
   {
@@ -188,7 +188,7 @@ const ideas = [
     title: 'Labels, bezels & control panels',
     wow: 'Functional detail that looks designed.',
     copy: 'Machine labels, switch plates, instrument panels: clean engraving on plastic that lasts.',
-    image: '/images/services/installation/Gemini_Generated_Image_94nxa994nxa994nx.png',
+    image: '/images/placeholders/cnc-laser-cutting.svg',
     span: '',
   },
 ];
@@ -246,11 +246,11 @@ export default function ImaginePage() {
             className="max-w-3xl"
           >
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-bright">Imagine</p>
-            <h1 className="font-display mt-4 text-4xl font-bold leading-[1.08] text-white sm:text-5xl md:text-6xl">
+            <h1 className="font-display mt-4 text-4xl font-bold leading-[1.08] text-ink-inverse sm:text-5xl md:text-6xl">
               Start with a sheet of MDF.
               <span className="mt-2 block text-accent-bright">End with something people can&apos;t stop touching.</span>
             </h1>
-            <p className="mt-5 max-w-2xl text-lg text-white/88">
+            <p className="mt-5 max-w-2xl text-lg text-[#d5dccb]">
               Novelty. Gifts. Brand pieces. Weird little inventions. This is where we show what laser and CNC can
               actually make, so your brain starts going “wait… we could do that.”
             </p>
@@ -271,9 +271,9 @@ export default function ImaginePage() {
         <div className="mx-auto grid max-w-content gap-6 md:grid-cols-3">
           {bedSpecs.map((spec) => (
             <div key={spec.label} className="border-l-2 border-accent pl-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-muted">{spec.label}</p>
-              <p className="font-display mt-2 text-xl font-bold text-ink md:text-2xl">{spec.value}</p>
-              <p className="mt-1 text-sm text-ink-muted">{spec.detail}</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">{spec.label}</p>
+              <p className="font-display mt-2 text-xl font-bold text-foreground md:text-2xl">{spec.value}</p>
+              <p className="mt-1 text-sm text-muted">{spec.detail}</p>
             </div>
           ))}
         </div>
@@ -284,10 +284,10 @@ export default function ImaginePage() {
         <div className="mx-auto max-w-content">
           <div className="max-w-2xl">
             <p className="section-eyebrow">Who this is for</p>
-            <h2 className="font-display mt-3 text-3xl font-bold text-ink md:text-4xl">
+            <h2 className="font-display mt-3 text-3xl font-bold text-foreground md:text-4xl">
               Corporate. Craft. Big business. First-time makers.
             </h2>
-            <p className="mt-4 text-lg text-ink-muted">
+            <p className="mt-4 text-lg text-muted">
               Different people. Same spark: turning an idea into a physical thing out of wood or plastic.
             </p>
           </div>
@@ -301,7 +301,7 @@ export default function ImaginePage() {
                 transition={{ duration: 0.4, delay: index * 0.05 }}
                 className="border border-[var(--line)] bg-warm-soft/35 p-6"
               >
-                <p className="text-base leading-relaxed text-ink">{item.line}</p>
+                <p className="text-base leading-relaxed text-foreground">{item.line}</p>
                 <footer className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-warm">
                   {item.who}
                 </footer>
@@ -316,7 +316,7 @@ export default function ImaginePage() {
         <div className="mx-auto max-w-content">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-bright">What we cut</p>
-            <h2 className="font-display mt-3 text-3xl font-bold text-white md:text-4xl">
+            <h2 className="font-display mt-3 text-3xl font-bold text-foreground md:text-4xl">
               MDF, plexiglass, Rowmark, ABS
             </h2>
             <p className="mt-4 text-lg text-[#c4cbb8]">
@@ -327,7 +327,7 @@ export default function ImaginePage() {
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {materials.map((material) => (
               <div key={material.name} className="border border-white/10 bg-[#252b20] p-5">
-                <h3 className="font-display text-xl font-bold text-white">{material.name}</h3>
+                <h3 className="font-display text-xl font-bold text-foreground">{material.name}</h3>
                 <p className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-warm">{material.vibe}</p>
                 <p className="mt-3 text-sm leading-relaxed text-[#c4cbb8]">{material.copy}</p>
               </div>
@@ -342,10 +342,10 @@ export default function ImaginePage() {
           <div className="flex flex-col gap-6 border-b border-[var(--line)] pb-8 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
               <p className="section-eyebrow">Possibility gallery</p>
-              <h2 className="font-display mt-3 text-3xl font-bold text-ink md:text-4xl">
+              <h2 className="font-display mt-3 text-3xl font-bold text-foreground md:text-4xl">
                 Oh, I didn&apos;t know you could do that
               </h2>
-              <p className="mt-3 text-ink-muted">
+              <p className="mt-3 text-muted">
                 Browse until something clicks. Then we turn it into a real brief.
               </p>
             </div>
@@ -362,7 +362,7 @@ export default function ImaginePage() {
                     className={`rounded-md px-4 py-2 text-sm font-semibold transition-colors ${
                       selected
                         ? 'bg-accent text-ink-inverse'
-                        : 'bg-surface-muted text-ink hover:bg-accent-soft'
+                        : 'bg-surface-muted text-foreground hover:bg-accent-soft'
                     }`}
                   >
                     {filter.label}
@@ -395,18 +395,19 @@ export default function ImaginePage() {
                       fill
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                       sizes="(max-width: 1024px) 100vw, 50vw"
+                      unoptimized={item.image.includes('/placeholders/')}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#121612]/80 via-[#121612]/25 to-transparent" />
                     <div className="absolute bottom-0 left-0 right-0 p-5">
                       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-bright">
                         {item.material}
                       </p>
-                      <h3 className="font-display mt-1 text-2xl font-bold text-white">{item.title}</h3>
+                      <h3 className="font-display mt-1 text-2xl font-bold text-ink-inverse">{item.title}</h3>
                     </div>
                   </div>
                   <div className="p-5">
-                    <p className="font-display text-base font-semibold text-ink">{item.wow}</p>
-                    <p className="mt-2 text-sm leading-relaxed text-ink-muted">{item.copy}</p>
+                    <p className="font-display text-base font-semibold text-foreground">{item.wow}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-muted">{item.copy}</p>
                     <p className="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-warm">
                       {item.process}
                     </p>
@@ -423,10 +424,10 @@ export default function ImaginePage() {
         <div className="mx-auto max-w-content">
           <div className="max-w-3xl">
             <p className="section-eyebrow">The list never ends</p>
-            <h2 className="font-display mt-3 text-3xl font-bold text-ink md:text-4xl">
+            <h2 className="font-display mt-3 text-3xl font-bold text-foreground md:text-4xl">
               If you can draw it, describe it, or steal the idea from a Pinterest save, we can usually cut it.
             </h2>
-            <ul className="mt-6 grid gap-3 text-ink-muted sm:grid-cols-2">
+            <ul className="mt-6 grid gap-3 text-muted sm:grid-cols-2">
               {[
                 'Cake toppers & party props',
                 'Boardroom crests & seals',
@@ -438,7 +439,7 @@ export default function ImaginePage() {
                 'That weird idea you haven’t told anyone yet',
               ].map((line) => (
                 <li key={line} className="flex items-start gap-2 text-sm sm:text-base">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-warm" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-[var(--radius)] bg-warm" />
                   <span>{line}</span>
                 </li>
               ))}
@@ -453,10 +454,10 @@ export default function ImaginePage() {
           <div className="grid lg:grid-cols-[1.15fr_0.85fr]">
             <div className="p-8 sm:p-12">
               <p className="section-eyebrow">Your move</p>
-              <h2 className="font-display mt-3 text-3xl font-bold text-ink md:text-4xl">
+              <h2 className="font-display mt-3 text-3xl font-bold text-foreground md:text-4xl">
                 Got that “oh hell yes” idea?
               </h2>
-              <p className="mt-4 max-w-xl text-lg text-ink-muted">
+              <p className="mt-4 max-w-xl text-lg text-muted">
                 Send a sketch, a photo of something similar, or just describe it. We&apos;ll tell you if it wants
                 laser, CNC, MDF, plexi, Rowmark, or ABS, and what it takes to make it real.
               </p>
@@ -466,7 +467,7 @@ export default function ImaginePage() {
                 </AnimatedButton>
                 <Link
                   href="/services/commercial/cnc-laser-cutting"
-                  className="inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-semibold text-ink transition-colors hover:text-accent"
+                  className="inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-semibold text-foreground transition-colors hover:text-accent"
                 >
                   Machine details →
                 </Link>
@@ -474,8 +475,8 @@ export default function ImaginePage() {
             </div>
             <div className="relative min-h-[260px] bg-[#1c2118] p-8 text-[#e8ebe2] sm:p-10">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent-bright">Beds</p>
-              <p className="font-display mt-4 text-2xl font-bold text-white">Laser 1200 × 900 mm</p>
-              <p className="font-display mt-2 text-2xl font-bold text-white">CNC 3 m × 2 m</p>
+              <p className="font-display mt-4 text-2xl font-bold text-foreground">Laser 1200 × 900 mm</p>
+              <p className="font-display mt-2 text-2xl font-bold text-foreground">CNC 3 m × 2 m</p>
               <p className="mt-6 text-sm leading-relaxed text-[#c4cbb8]">
                 Wood and plastic. Fine detail on the laser. Big dimensional work on the CNC. Same workshop.
               </p>

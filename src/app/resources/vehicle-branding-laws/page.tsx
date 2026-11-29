@@ -65,13 +65,8 @@ export default function VehicleBrandingLawsPage() {
 
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-20">
+      <section className="section-pad">
         <div className="max-w-5xl mx-auto">
           <div className="mb-12">
             <Link href="/resources" className="inline-flex items-center text-sm text-accent hover:text-accent mb-6 transition-colors">
@@ -79,7 +74,7 @@ export default function VehicleBrandingLawsPage() {
             </Link>
             <p className="text-xs uppercase tracking-[0.4em] text-accent mb-4">Fleet Guide</p>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-              <span className="block text-white">Vehicle Branding Laws</span>
+              <span className="block text-foreground">Vehicle Branding Laws</span>
               <span className="block text-accent">
                 South African Road Traffic Regulations
               </span>
@@ -91,7 +86,7 @@ export default function VehicleBrandingLawsPage() {
 
           <div className="mb-8 rounded-2xl border border-[#FF6B00]/30 bg-[#FF6B00]/5 p-6">
             <p className="text-ink-muted">
-              <strong className="text-white">Legal Note:</strong> This guide provides general information based on the National Road Traffic Act. Always consult with legal counsel and verify current regulations with relevant authorities. Regulations may vary by province and municipality.
+              <strong className="text-foreground">Legal Note:</strong> This guide provides general information based on the National Road Traffic Act. Always consult with legal counsel and verify current regulations with relevant authorities. Regulations may vary by province and municipality.
             </p>
           </div>
 
@@ -105,7 +100,7 @@ export default function VehicleBrandingLawsPage() {
                 <ul className="space-y-3">
                   {section.items.map((item, index) => (
                     <li key={index} className="flex items-start gap-3">
-                      <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33] flex-shrink-0" />
+                      <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent flex-shrink-0" />
                       <span className="text-ink-muted">{item}</span>
                     </li>
                   ))}
@@ -114,14 +109,14 @@ export default function VehicleBrandingLawsPage() {
             ))}
           </div>
 
-          <div className="mt-12 rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/5 to-[#1E8F40]/5 p-8 text-center">
+          <div className="mt-12 rounded-3xl border border-accent bg-accent-soft p-8 text-center">
             <h3 className="text-2xl font-bold text-ink mb-3">Need Fleet Branding Support?</h3>
             <p className="text-ink-muted mb-6">
               Our certified installers ensure all vehicle wraps and fleet branding meet South African regulations. We handle compliance documentation and provide installation certificates.
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center rounded-full bg-[#AEDD33] px-8 py-4 text-base font-semibold text-ink-inverse "
+              className="inline-flex items-center justify-center rounded-[var(--radius)] bg-accent px-8 py-4 text-base font-semibold text-ink-inverse "
             >
               Get Fleet Branding Quote
             </Link>

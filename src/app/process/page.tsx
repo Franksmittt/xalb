@@ -67,10 +67,10 @@ export default function ProcessPage() {
         <div className="mx-auto max-w-content">
           <div className="max-w-3xl">
             <p className="section-eyebrow">Our process</p>
-            <h1 className="font-display mt-3 text-4xl font-bold text-ink md:text-5xl">
+            <h1 className="font-display mt-3 text-4xl font-bold text-foreground md:text-5xl">
               From idea to cut file to finished piece
             </h1>
-            <p className="mt-5 text-lg text-ink-muted">
+            <p className="mt-5 text-lg text-muted">
               Built around CNC and laser production for commercial clients, with print, fleet, and install when
               the brief needs more than fabrication.
             </p>
@@ -83,7 +83,7 @@ export default function ProcessPage() {
               </Link>
               <Link
                 href="/services/commercial/cnc-laser-cutting"
-                className="inline-flex items-center justify-center rounded-md border border-[var(--line)] px-6 py-3 text-sm font-semibold text-ink"
+                className="inline-flex items-center justify-center rounded-md border border-[var(--line)] px-6 py-3 text-sm font-semibold text-foreground"
               >
                 Explore CNC &amp; laser
               </Link>
@@ -101,15 +101,15 @@ export default function ProcessPage() {
             >
               <div>
                 <span className="font-display text-sm font-bold text-accent">Step</span>
-                <p className="font-display text-4xl font-bold text-ink">{step.step}</p>
+                <p className="font-display text-4xl font-bold text-foreground">{step.step}</p>
               </div>
               <div>
-                <h2 className="font-display text-2xl font-bold text-ink">{step.title}</h2>
-                <p className="mt-3 max-w-2xl text-ink-muted leading-relaxed">{step.description}</p>
-                <ul className="mt-4 space-y-2 text-sm text-ink-muted">
+                <h2 className="font-display text-2xl font-bold text-foreground">{step.title}</h2>
+                <p className="mt-3 max-w-2xl text-muted leading-relaxed">{step.description}</p>
+                <ul className="mt-4 space-y-2 text-sm text-muted">
                   {step.cues.map((cue) => (
                     <li key={cue} className="flex items-start gap-2">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-[var(--radius)] bg-accent" />
                       <span>{cue}</span>
                     </li>
                   ))}

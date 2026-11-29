@@ -46,13 +46,8 @@ export default function TimelineCalculatorPage() {
 
   return (
     <main className="page-shell">
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle,_rgba(255,255,255,0.08)_1px,_transparent_1px)] [background-size:80px_80px]" />
-        <div className="absolute top-20 left-10 w-96 h-96 bg-[#AEDD33]/10 rounded-full blur-[120px]" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#FF1744]/10 rounded-full blur-[120px]" />
-      </div>
 
-      <section className="relative z-10 px-4 sm:px-6 lg:px-8 py-20">
+      <section className="section-pad">
         <div className="max-w-4xl mx-auto">
           <div className="mb-12">
             <Link href="/resources" className="inline-flex items-center text-sm text-accent hover:text-accent mb-6 transition-colors">
@@ -60,7 +55,7 @@ export default function TimelineCalculatorPage() {
             </Link>
             <p className="text-xs uppercase tracking-[0.4em] text-accent mb-4">Planning Tool</p>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
-              <span className="block text-white">Installation Timeline Calculator</span>
+              <span className="block text-foreground">Installation Timeline Calculator</span>
               <span className="block text-accent">
                 Estimate Your Project Timeline
               </span>
@@ -81,7 +76,7 @@ export default function TimelineCalculatorPage() {
                     <select
                       value={projectType}
                       onChange={(e) => setProjectType(e.target.value)}
-                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-[#AEDD33] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-accent focus:outline-none"
                     >
                       <option value="">Select type</option>
                       <option value="signage">Signage</option>
@@ -98,7 +93,7 @@ export default function TimelineCalculatorPage() {
                       value={quantity}
                       onChange={(e) => setQuantity(e.target.value)}
                       placeholder="e.g., 10"
-                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink placeholder-slate-500 focus:border-[#AEDD33] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink placeholder-slate-500 focus:border-accent focus:outline-none"
                     />
                   </div>
 
@@ -107,7 +102,7 @@ export default function TimelineCalculatorPage() {
                     <select
                       value={complexity}
                       onChange={(e) => setComplexity(e.target.value)}
-                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-[#AEDD33] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-accent focus:outline-none"
                     >
                       <option value="">Select complexity</option>
                       <option value="low">Low (Standard design)</option>
@@ -121,7 +116,7 @@ export default function TimelineCalculatorPage() {
                     <select
                       value={material}
                       onChange={(e) => setMaterial(e.target.value)}
-                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-[#AEDD33] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-accent focus:outline-none"
                     >
                       <option value="">Select availability</option>
                       <option value="standard">Standard (In stock)</option>
@@ -134,7 +129,7 @@ export default function TimelineCalculatorPage() {
                     <select
                       value={siteAccess}
                       onChange={(e) => setSiteAccess(e.target.value)}
-                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-[#AEDD33] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-lg bg-surface border border-[var(--line)] text-ink focus:border-accent focus:outline-none"
                     >
                       <option value="">Select access</option>
                       <option value="easy">Easy (Ground level)</option>
@@ -147,7 +142,7 @@ export default function TimelineCalculatorPage() {
             </div>
 
             <div>
-              <div className="rounded-3xl border border-[#AEDD33]/30 bg-gradient-to-br from-[#AEDD33]/5 to-[#1E8F40]/5 p-8 sticky top-8">
+              <div className="rounded-3xl border border-accent bg-accent-soft p-8 sticky top-8">
                 <h2 className="text-xl font-bold text-ink mb-6">Estimated Timeline</h2>
                 {timeline ? (
                   <div>
@@ -157,19 +152,19 @@ export default function TimelineCalculatorPage() {
                       <p>This estimate includes:</p>
                       <ul className="space-y-2 ml-4">
                         <li className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33]" />
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent" />
                           <span>Design approval (if needed)</span>
                         </li>
                         <li className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33]" />
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent" />
                           <span>Material procurement</span>
                         </li>
                         <li className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33]" />
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent" />
                           <span>Production time</span>
                         </li>
                         <li className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#AEDD33]" />
+                          <span className="mt-1.5 h-1.5 w-1.5 rounded-[var(--radius)] bg-accent" />
                           <span>Installation scheduling</span>
                         </li>
                       </ul>
@@ -180,7 +175,7 @@ export default function TimelineCalculatorPage() {
                       </p>
                       <Link
                         href="/contact"
-                        className="block w-full text-center rounded-full bg-[#AEDD33] px-6 py-3 text-sm font-semibold text-ink-inverse "
+                        className="block w-full text-center rounded-[var(--radius)] bg-accent px-6 py-3 text-sm font-semibold text-ink-inverse "
                       >
                         Get Accurate Quote
                       </Link>

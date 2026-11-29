@@ -16,62 +16,67 @@ export default function ServiceDetail({ service }: { service: CatalogService }) 
     serviceType: service.title,
   };
 
+  const isPlaceholder = service.heroImage.includes('/placeholders/');
+
   return (
-    <main className="page-shell">
+    <main className="page-shell bg-background">
       <StructuredData data={jsonLd} />
 
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0">
-          <Image src={service.heroImage} alt="" fill priority className="object-cover" sizes="100vw" />
-          <div className="absolute inset-0 bg-[#050505]/75" />
-        </div>
-        <div className="relative z-10 mx-auto max-w-content px-4 py-24 sm:px-6 lg:px-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-cyan-300">
-            {service.silo === 'commercial' ? 'Commercial manufacturing' : 'Retail & walk-in'}
-          </p>
-          <h1 className="font-display mt-4 max-w-3xl text-4xl font-bold text-white md:text-5xl">{service.title}</h1>
-          <p className="mt-4 max-w-2xl text-lg text-white/85">{service.tagline}</p>
-          <p className="mt-4 max-w-2xl text-white/70">{service.summary}</p>
-          <div className="mt-6 flex flex-wrap gap-4 text-sm text-white/60">
-            <span>{service.leadTime}</span>
-            <span aria-hidden>·</span>
-            <span>{service.capacity}</span>
-            <span aria-hidden>·</span>
-            <span>{service.qa}</span>
+      <section className="section-pad border-b border-line bg-surface">
+        <div className="mx-auto grid max-w-wide gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-10">
+          <div className="flex flex-col">
+            <p className="section-eyebrow">
+              {service.silo === 'commercial' ? 'Commercial manufacturing' : 'Retail & walk-in'}
+            </p>
+            <h1 className="mt-3 text-balance">{service.title}</h1>
+            <p className="section-lede">{service.tagline}</p>
+            <p className="mt-4 max-w-xl text-muted">{service.summary}</p>
+            <div className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm text-steel">
+              <span>{service.leadTime}</span>
+              <span aria-hidden>·</span>
+              <span>{service.capacity}</span>
+              <span aria-hidden>·</span>
+              <span>{service.qa}</span>
+            </div>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <Link href="/contact" className="btn-primary">
+                Request a quote
+              </Link>
+              <Link href="/services" className="btn-secondary">
+                All services
+              </Link>
+            </div>
           </div>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center rounded-full border border-cyan-400/50 bg-cyan-400/10 px-6 py-3 text-sm font-semibold text-cyan-300 hover:bg-cyan-400 hover:text-neutral-950"
-            >
-              Initiate a project
-            </Link>
-            <Link
-              href="/services"
-              className="inline-flex items-center justify-center rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white"
-            >
-              All services
-            </Link>
+          <div className="relative min-h-[16rem] overflow-hidden border border-line bg-surface-muted">
+            <Image
+              src={service.heroImage}
+              alt=""
+              fill
+              priority
+              className="object-cover"
+              sizes="(max-width:1024px) 100vw, 50vw"
+              unoptimized={isPlaceholder}
+            />
           </div>
         </div>
       </section>
 
-      <section className="border-b border-[var(--line)] bg-white px-4 py-14 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-content gap-6 sm:grid-cols-3">
+      <section className="section-pad border-b border-line bg-background">
+        <div className="mx-auto grid max-w-wide gap-6 sm:grid-cols-3">
           {service.highlights.map((h) => (
             <div key={h.label} className="border-l-2 border-accent pl-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ink-muted">{h.label}</p>
-              <p className="font-display mt-2 text-2xl font-bold text-ink">{h.value}</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted">{h.label}</p>
+              <p className="mt-2 text-2xl font-bold text-foreground">{h.value}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-content gap-12 lg:grid-cols-2">
+      <section className="section-pad border-b border-line bg-surface">
+        <div className="mx-auto grid max-w-wide gap-12 lg:grid-cols-2">
           <div>
-            <h2 className="font-display text-2xl font-bold text-ink">In-house manufacturing infrastructure</h2>
-            <ul className="mt-5 space-y-3 text-ink-muted">
+            <h2 className="text-balance">In-house manufacturing infrastructure</h2>
+            <ul className="mt-5 space-y-3 text-muted">
               {service.bullets.map((b) => (
                 <li key={b} className="flex gap-3">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
@@ -82,16 +87,16 @@ export default function ServiceDetail({ service }: { service: CatalogService }) 
             {service.materials.length > 0 && (
               <div className="mt-8">
                 <p className="section-eyebrow">Materials</p>
-                <p className="mt-3 text-sm text-ink-muted">{service.materials.join(' · ')}</p>
+                <p className="mt-3 text-sm text-muted">{service.materials.join(' · ')}</p>
               </div>
             )}
           </div>
           <div>
-            <h2 className="font-display text-2xl font-bold text-ink">What we produce</h2>
-            <ul className="mt-5 space-y-3 text-ink-muted">
+            <h2 className="text-balance">What we produce</h2>
+            <ul className="mt-5 space-y-3 text-muted">
               {service.offerings.map((b) => (
                 <li key={b} className="flex gap-3">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-warm" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
                   {b}
                 </li>
               ))}
@@ -100,27 +105,30 @@ export default function ServiceDetail({ service }: { service: CatalogService }) 
         </div>
       </section>
 
-      <section className="bg-[#121212] px-4 py-16 text-white sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-content gap-10 lg:grid-cols-2">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-red-400">The challenge</p>
-            <p className="mt-4 text-lg text-neutral-300">{service.problem}</p>
+      <section className="section-pad border-b border-line bg-background">
+        <div className="mx-auto grid max-w-wide gap-10 lg:grid-cols-2">
+          <div className="border border-line bg-surface p-6 sm:p-7">
+            <p className="section-eyebrow">The challenge</p>
+            <p className="mt-4 text-base leading-relaxed text-muted">{service.problem}</p>
           </div>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-400">The Xsphere solution</p>
-            <p className="mt-4 text-lg text-neutral-300">{service.solution}</p>
+          <div className="border border-line bg-surface p-6 sm:p-7">
+            <p className="section-eyebrow">The Xsphere solution</p>
+            <p className="mt-4 text-base leading-relaxed text-muted">{service.solution}</p>
           </div>
         </div>
       </section>
 
-      <section className="px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-content">
-          <h2 className="font-display text-2xl font-bold text-ink">Questions procurement actually asks</h2>
-          <dl className="mt-8 space-y-6">
-            {service.faqs.map((faq) => (
-              <div key={faq.question} className="border-t border-[var(--line)] pt-5">
-                <dt className="font-semibold text-ink">{faq.question}</dt>
-                <dd className="mt-2 text-ink-muted">{faq.answer}</dd>
+      <section className="section-pad border-b border-line bg-surface">
+        <div className="mx-auto max-w-wide">
+          <h2 className="text-balance">Questions procurement actually asks</h2>
+          <dl className="section-stack space-y-0 border border-line bg-background">
+            {service.faqs.map((faq, i) => (
+              <div
+                key={faq.question}
+                className={`px-5 py-5 sm:px-6 ${i !== service.faqs.length - 1 ? 'border-b border-line' : ''}`}
+              >
+                <dt className="font-semibold text-foreground">{faq.question}</dt>
+                <dd className="mt-2 text-muted">{faq.answer}</dd>
               </div>
             ))}
           </dl>
@@ -128,10 +136,10 @@ export default function ServiceDetail({ service }: { service: CatalogService }) 
       </section>
 
       {service.related.length > 0 && (
-        <section className="border-t border-[var(--line)] px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-content">
+        <section className="section-pad border-b border-line bg-background">
+          <div className="mx-auto max-w-wide">
             <p className="section-eyebrow">Related</p>
-            <div className="mt-6 grid gap-4 sm:grid-cols-3">
+            <div className="section-stack grid items-stretch gap-5 sm:grid-cols-3">
               {service.related.map((slug) => {
                 const rel = catalogMap[slug];
                 if (!rel) return null;
@@ -139,11 +147,11 @@ export default function ServiceDetail({ service }: { service: CatalogService }) 
                   <Link
                     key={slug}
                     href={servicePath(rel)}
-                    className="border border-[var(--line)] bg-surface p-5 transition-colors hover:border-accent"
+                    className="flex h-full flex-col border border-line bg-surface p-5 transition-colors hover:border-accent sm:p-6"
                   >
-                    <p className="text-xs uppercase tracking-widest text-ink-muted">{rel.silo}</p>
-                    <h3 className="font-display mt-2 text-lg font-bold text-ink">{rel.navLabel}</h3>
-                    <p className="mt-2 text-sm text-ink-muted">{rel.tagline}</p>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-muted">{rel.silo}</p>
+                    <h3 className="mt-2 text-lg font-bold text-foreground">{rel.navLabel}</h3>
+                    <p className="mt-2 flex-1 text-sm text-muted">{rel.tagline}</p>
                   </Link>
                 );
               })}
@@ -152,16 +160,13 @@ export default function ServiceDetail({ service }: { service: CatalogService }) 
         </section>
       )}
 
-      <section className="px-4 pb-20 sm:px-6 lg:px-8">
-        <div className="mx-auto flex max-w-content flex-col gap-6 border border-[var(--line)] bg-surface p-8 md:flex-row md:items-center md:justify-between">
+      <section className="section-pad bg-surface">
+        <div className="mx-auto flex max-w-wide flex-col gap-6 border border-line bg-background p-7 sm:p-8 md:flex-row md:items-center md:justify-between">
           <div>
-            <h2 className="font-display text-2xl font-bold text-ink">Submit files or walk in with the idea</h2>
-            <p className="mt-2 text-ink-muted">Alberton production floor · {service.leadTime}</p>
+            <h2 className="text-balance">Submit files or walk in with the idea</h2>
+            <p className="mt-2 text-muted">Alberton production floor · {service.leadTime}</p>
           </div>
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center rounded-md bg-accent px-6 py-3 text-sm font-semibold text-white"
-          >
+          <Link href="/contact" className="btn-primary self-start">
             Request a quote
           </Link>
         </div>
